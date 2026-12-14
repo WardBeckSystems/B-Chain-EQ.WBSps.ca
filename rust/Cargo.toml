@@ -1,0 +1,11 @@
+[package]
+name = "wbs-bchain"
+description = "M419B B-Chain EQ: 31 third-octave bells (±12 dB) per loudspeaker output, the room's correction (used by the M419 Cinema Processor, wbs-cinema)"
+version.workspace = true
+edition.workspace = true
+license-file.workspace = true
+publish.workspace = true
+
+[dependencies]
+# the bells (Ward-Beck-Plugin-Core filter-design, the shared filter sections; the M402G's bands)
+wbs-filter-design = { git = "https://github.com/WardBeckSystems/Ward-Beck-Plugin-Core" }

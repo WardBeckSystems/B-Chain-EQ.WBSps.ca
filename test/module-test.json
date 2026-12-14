@@ -1,0 +1,9 @@
+{
+  "views": [
+    {"view": "cinema", "minModules": 3, "models": ["M419B"], "selectors": {".bce-mod": 3, "[data-bce-sel]": 13, ".bce-mod .ir-pfader": 93}}
+  ],
+  "rust": {"crates": ["wbs-bchain"]},
+  "api": [
+    {"path": "/api/cinema", "keys": ["eq", "bands"]}
+  ]
+}

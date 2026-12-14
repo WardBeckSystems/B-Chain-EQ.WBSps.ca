@@ -1,0 +1,9 @@
+/*! Copyright (c) 2016 Tony Kuzub, contributor and maintainer (i@like.audio). Licensed under the Apache License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0). Ward-Beck Systems is a trademark (Ward-Beck.com - Ward-Beck.ca). */
+/* The M419B B-Chain EQ (web/M419B.ts): the head row (the shown output's screen, the output keys). Why a separate file:
+   the layout only; materials and ink come from the theme tokens (views follow theme). */
+.bce-head { display: flex; align-items: center; gap: 6px; }
+.bce-head .bce-scr { flex: 0 0 4.2em; }
+.bce-keys { flex: 1 1 auto; display: flex; gap: 3px; }
+.bce-keys .wbs-key { flex: 1 1 0; min-width: 0; padding-inline: 2px; font-size: 0.6rem; }
+/* an output the room's FORMAT does not play: dim, still pickable (its B-chain is kept) */
+.bce-keys .wbs-key.bce-off:not(.active) { opacity: 0.45; }
