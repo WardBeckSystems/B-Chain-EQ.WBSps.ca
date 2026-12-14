@@ -41,14 +41,14 @@ export const GROUPS: readonly BChainGroup[] = [
 const W = 3 * 55.49;
 /** The first and last fader's x, mm. */
 const X0 = 15, X1 = W - 7;
-/** The faders' travel and middle, mm: half again the M402G's travel, a wider cap (the point of the module). */
-const TRAVEL = 108, MID = 101;
+/** The faders' travel and middle, mm: 1.7 × the M402G's travel, a wider cap (the point of the module); the whole column is the grip. */
+const TRAVEL = 122, MID = 104;
 /** Gives the name of a centre as on the panel: 31.5, 1k, 12.5k. */
 const hzName = (f: number) => (f >= 1000 ? `${f / 1000}k` : String(f));
 
 /** The fader of band `i` (0 … 30). Why: the panel draws it; the rack's drag turns it by the same range. */
 export const fader = (i: number): PanelKnob => ({
-  kind: 'knob', key: `g${i + 1}`, label: `${hzName(CENTRES[i]!)} Hz`, at: [X0 + ((X1 - X0) * i) / (BANDS - 1), MID], d: 4.4, fader: TRAVEL,
+  kind: 'knob', key: `g${i + 1}`, label: `${hzName(CENTRES[i]!)} Hz`, at: [X0 + ((X1 - X0) * i) / (BANDS - 1), MID], d: 4.7, fader: TRAVEL,
   min: -EQ_DB, max: EQ_DB, step: 0.5, unit: 'dB', cap: 'white',
   ticks: i ? 1 : 9, scale: i ? [] : [[-12, '-12'], [-6, '-6'], [0, '0'], [6, '+6'], [12, '+12']],
 });
@@ -58,10 +58,10 @@ const PANEL: Panel = {
   w: W, top: 196, bottom: 8,
   items: [
     { kind: 'html', key: 'keys', at: [W / 2, 182], w: W - 12 },
-    ...CENTRES.flatMap((f, i): PanelItem[] => [fader(i), { kind: 'text', at: [fader(i).at[0], i % 2 ? 37 : 40.5], s: hzName(f), size: 1.9 }]),
-    { kind: 'text', at: [X0 - 9, 33.5], s: 'Hz', size: 2.1 },
-    { kind: 'push', key: 'flat', label: 'FLAT (the shown output\'s 31 faders to 0)', at: [W / 2, 21], d: 8, colour: 'white' },
-    { kind: 'text', at: [W / 2 + 11, 21], s: 'FLAT', size: 2.4 },
+    ...CENTRES.flatMap((f, i): PanelItem[] => [fader(i), { kind: 'text', at: [fader(i).at[0], i % 2 ? 33.5 : 37], s: hzName(f), size: 1.9 }]),
+    { kind: 'text', at: [X0 - 9, 30.5], s: 'Hz', size: 2.1 },
+    { kind: 'push', key: 'flat', label: 'FLAT (the shown output\'s 31 faders to 0)', at: [W / 2, 18], d: 8, colour: 'white' },
+    { kind: 'text', at: [W / 2 + 11, 18], s: 'FLAT', size: 2.4 },
   ],
 };
 
