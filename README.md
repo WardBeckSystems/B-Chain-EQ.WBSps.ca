@@ -6,7 +6,7 @@ third-octave faders (20 Hz … 20 kHz, ±12 dB) on each output of the
 an analyser, as a cinema's B-chain is.
 
 Made its own module on 2026-12-13 (2026|59): the B-chain had been two units of the M419, its faders too small to use
-without the magnifier. It stands in the XTM's MONITORING ▸ CINEMA rack, the rack after the M419: one M419B for each
+without the magnifier. It stands in the XTM's MONITORING ▸ CINEMA bucket, the bucket after the M419: one M419B for each
 group of outputs of a 7.2.4 room.
 
 | M419B | Outputs |
@@ -33,7 +33,7 @@ in `POST /api/cinema {"eq": {"<output>": [31 dB] or {"<band 1-31>": dB}}}` and `
 ## Layout
 
 - `rust/`: the crate `wbs-bchain` (in the Audio Tap's workspace, where this repo is `modules/B-Chain-EQ.WBSps.ca`).
-- `web/`: the face (M419B.ts, M419B.css), drawn by the XTM's CINEMA rack (src/views/cinema-view.ts).
+- `web/`: the face (M419B.ts, M419B.css), drawn by the XTM's CINEMA bucket (src/views/cinema-view.ts).
 - [TEST.md](TEST.md), [test/module-test.json](test/module-test.json): the tests.
 
 ## Licence

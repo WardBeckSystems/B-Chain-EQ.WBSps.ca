@@ -19,7 +19,7 @@ node tools/module-test.mjs B-Chain-EQ.WBSps.ca
 
 ## By hand
 
-Start the Audio Tap and open the XTM, MONITORING ▸ CINEMA, the second rack.
+Start the Audio Tap and open the XTM, MONITORING ▸ CINEMA, the second bucket.
 
 1. Pick an output key: its screen shows it, the faders show its 31 bands.
 2. PINK NOISE on that output (on the M419); with an analyser in the room, pull the bands to a flat response.
