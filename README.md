@@ -15,6 +15,12 @@ group of outputs of a 7.2.4 room.
 | SURROUND | Lss Rss Lrs Rrs |
 | HEIGHTS | Ltf Rtf Ltr Rtr |
 
+## How to use
+
+Start on the M419 beside it: PINK NOISE on one loudspeaker, an analyser in the middle of the seats. Here, push the key of
+the same output and set the faders until the analyser reads flat. Then the next output. The faders show one output at a
+time; each output keeps its own 31.
+
 ## Controls
 
 | Control | Range | What it does |
@@ -22,6 +28,13 @@ group of outputs of a 7.2.4 room.
 | Output keys | the group's outputs | the output the faders show (lit); dim: not in the room's FORMAT (its B-chain is kept) |
 | Faders | 31 bands, −12 … +12 dB | the shown output's bells (third-octave wide) |
 | FLAT | | the shown output's 31 faders to 0 dB |
+
+## Reuse it
+
+- **In a Rust program:** the crate `wbs-bchain` is one output's 31 bands, with no Tap and no thread. Make one `BChain` for
+  each loudspeaker, `set` its gains, then `run` each sample. See [rust/examples/use_it.rs](rust/examples/use_it.rs).
+- **In a page:** `m419bHtml` in [web/M419B.ts](web/M419B.ts) only draws. The page gives it the gains and handles the faders.
+- It has no API and no flow of its own: the M419 runs it.
 
 ## How it works
 
@@ -32,7 +45,7 @@ in `POST /api/cinema {"eq": {"<output>": [31 dB] or {"<band 1-31>": dB}}}` and `
 
 ## Layout
 
-- `rust/`: the crate `wbs-bchain` (in the Audio Tap's workspace, where this repo is `modules/B-Chain-EQ.WBSps.ca`).
+- `rust/`: the crate `wbs-bchain` and its example (in the Audio Tap's workspace, where this repo is `modules/B-Chain-EQ.WBSps.ca`).
 - `web/`: the face (M419B.ts, M419B.css), drawn by the XTM's CINEMA bucket (src/views/cinema-view.ts).
 - [TEST.md](TEST.md), [test/module-test.json](test/module-test.json): the tests.
 
