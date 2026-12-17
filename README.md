@@ -73,7 +73,7 @@ time; each output keeps its own 31.
 | M419B | in | the MXL flow that you pick | 13 | – |
 | M419B | out | `wbs-cinema-out` | 13 | – |
 
-Control by a protocol: each line of [Parameters](#parameters) has the same path in NMOS IS-12, NMOS IS-07 (a tally), Ember+ and SMPTE ST 2138. By RPC, `cinema/surround` is `GetCinemaSurround` and `SetCinemaSurround`.
+Control by a protocol: each line of [Parameters](#parameters) has the same path in NMOS IS-12, NMOS IS-07 (a tally), Ember+ and SMPTE ST 2138. By RPC, `cinema/surround` is `GetCinemaSurround` and `SetCinemaSurround`; by OSC, the address `/cinema/surround`.
 <!-- /made:io -->
 
 ## API
