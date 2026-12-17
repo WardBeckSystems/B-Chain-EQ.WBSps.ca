@@ -6,12 +6,26 @@
 //! own module, M419B, with faders big enough to use): the face and the DSP of the M419B live in one repo
 //! (B-Chain-EQ.WBSps.ca); the M419 Cinema Processor (wbs-cinema) runs one [`BChain`] per output, the M419B's face sets
 //! the gains through the M419's API (/api/cinema `eq`).
+//!
+//! Build with it: one output, 6 dB up at 1 kHz.
+//!
+//! ```
+//! use wbs_bchain::{BChain, BANDS, THIRD_OCTAVES};
+//!
+//! let mut gains = [0.0; BANDS];
+//! gains[THIRD_OCTAVES.iter().position(|hz| *hz == 1000.0).unwrap()] = 6.0;
+//! let mut eq = BChain::new(48000);
+//! eq.set(&gains, 48000);
+//! let out: Vec<f64> = (0..480).map(|i| eq.run((i as f64 * 0.1309).sin() * 0.1)).collect();
+//! assert_eq!(out.len(), 480);
+//! assert!((eq.db(1000.0) - 6.0).abs() < 0.05);
+//! ```
 
 use wbs_filter_design::biquad::{self, Cascade, Coef};
 use wbs_filter_design::rbj::{self, Shape};
 pub use wbs_filter_design::THIRD_OCTAVES;
 
-/// The bands. Why: the GEQ-31, third octaves 20 Hz … 20 kHz.
+/// The bands. Why: third octaves, as the M402G's, 20 Hz … 20 kHz.
 pub const BANDS: usize = 31;
 /// The gain range of a band, dB. Why: a room correction, not a tone control.
 pub const EQ_DB: f64 = 12.0;
