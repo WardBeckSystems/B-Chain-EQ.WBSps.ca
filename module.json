@@ -1,0 +1,22 @@
+{
+  "modules": [
+    {
+      "model": "M419B",
+      "name": "B-Chain EQ",
+      "does": "31 FADERS FOR EACH CINEMA LOUDSPEAKER",
+      "view": "cinema",
+      "archive": null,
+      "from": null,
+      "core": { "repo": "WardBeckSystems/B-Chain-EQ.WBSps.ca", "path": "rust/src", "crate": "wbs-bchain" },
+      "engine": { "plugin": "cinema", "device": "*" },
+      "io": { "in": "audio", "out": "audio" },
+      "guide": [
+        "PUSH the key of an output.",
+        "WATCH the screen name that output.",
+        "SET the 31 faders to flatten the room.",
+        "PUSH FLAT to set all 31 to 0.",
+        "LISTEN: the tone of that loudspeaker changes."
+      ]
+    }
+  ]
+}
