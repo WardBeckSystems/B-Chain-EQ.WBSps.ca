@@ -7,3 +7,6 @@
 .bce-keys .wbs-key { flex: 1 1 0; min-width: 0; padding-inline: 2px; font-size: 0.6rem; }
 /* an output the room's FORMAT does not play: dim, still pickable (its B-chain is kept) */
 .bce-keys .wbs-key.bce-off:not(.active) { opacity: 0.45; }
+/* the dB numbers end before their ticks (the kit centres them, so the ticks ran through "+12" and "+6") */
+.bce-mod .ir-pfader svg { overflow: visible; }
+.bce-mod .ir-pfader .ir-scale text { text-anchor: end; }
