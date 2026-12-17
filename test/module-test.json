@@ -1,6 +1,6 @@
 {
   "views": [
-    {"view": "cinema", "minModules": 3, "models": ["M419B"], "selectors": {".bce-mod": 3, "[data-bce-sel]": 13, ".bce-mod .ir-pfader": 93}}
+    {"view": "cinema", "tab": 2, "minModules": 3, "models": ["M419B"], "selectors": {".bce-mod": 3, "[data-bce-sel]": 13, ".bce-mod .ir-pfader": 93}}
   ],
   "rust": {"crates": ["wbs-bchain"]},
   "api": [
