@@ -48,8 +48,8 @@ Open the XTM at [#cinema-2](https://xtm.wbsps.ca/#cinema-2). The [Ward-Beck Audi
 
 1. PUSH the key of an output.
 2. WATCH the screen name that output.
-3. SET the 31 faders to flatten the room.
-4. PUSH FLAT to set all 31 to 0.
+3. PUSH FLAT to set all 31 to 0.
+4. SET the 31 faders to flatten the room.
 5. LISTEN: the tone of that loudspeaker changes.
 <!-- /made:use -->
 
