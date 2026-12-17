@@ -3,12 +3,12 @@
 <!-- made:top -->
 | Module | What it does | Live module | Archive document | Core code |
 |---|---|---|---|---|
-| **M419B B-Chain EQ** | 31 FADERS FOR EACH CINEMA LOUDSPEAKER | [#cinema-2](https://xtm.wbsps.ca/#cinema-2) | new module | [wbs-bchain](https://github.com/WardBeckSystems/B-Chain-EQ.WBSps.ca/tree/main/rust/src) |
+| **M419B B-Chain EQ** | 31 FADERS FOR EACH CINEMA LOUDSPEAKER | [#cinema-2](https://xtm.wbsps.ca/#cinema-2) | new module | [wbs-bchain](https://github.com/WardBeckSystems/M419B-B-Chain-EQ.WBSps.ca/tree/main/rust/src) |
 <!-- /made:top -->
 
 The room's correction of a cinema's loudspeakers, for the Ward-Beck XTM and the Ward-Beck Audio Tap: 31
 third-octave faders (20 Hz … 20 kHz, ±12 dB) on each output of the
-[M419 Cinema Processor](https://github.com/WardBeckSystems/Cinema-Processor.WBSps.ca), set with its pink noise and
+[M419 Cinema Processor](https://github.com/WardBeckSystems/M419-Cinema-Processor.WBSps.ca), set with its pink noise and
 an analyser, as a cinema's B-chain is.
 
 Made its own module on 2026-12-13 (2026|59): the B-chain had been two units of the M419, its faders too small to use
@@ -188,7 +188,7 @@ All of them, with their values now: `GET /api/params`.
 <!-- made:hooks -->
 ### DSP and engine
 
-Crate [`wbs-bchain`](https://github.com/WardBeckSystems/B-Chain-EQ.WBSps.ca/tree/main/rust/src)
+Crate [`wbs-bchain`](https://github.com/WardBeckSystems/M419B-B-Chain-EQ.WBSps.ca/tree/main/rust/src)
 
 | Public item | What it does |
 |---|---|
